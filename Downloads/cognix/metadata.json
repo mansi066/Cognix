@@ -1,0 +1,8 @@
+{
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ],
+  "name": "Cognix",
+  "description": "Discover your ideal\ncareer path with Cognix.\nUnsure about your future? Answer a quick psychometric & cognitive test, and let Cognix's intelligent engine analyze your unique profile to suggest the perfect degrees or job roles."
+}
